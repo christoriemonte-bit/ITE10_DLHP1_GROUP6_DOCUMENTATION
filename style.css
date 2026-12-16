@@ -1,0 +1,272 @@
+*{
+    margin: 0;
+    padding: 0;   
+}
+.main{
+    width: 100%;
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.477)50%,rgba(255, 255, 255, 0.477)50%), url(1.jpg) center top no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    text-align: center;
+    font-size: 29px;
+    font-family: Arial, sans-serif;
+    padding-top: 40vh;
+}
+html{
+    scroll-behavior: smooth;
+}
+.navbar{
+    width: 100%;
+    height: 80px;
+    margin: auto;
+    background:linear-gradient(rgba(225, 236, 237, 0.436))
+}
+.icon{
+    width: 200px;
+    float: left;
+    height: 80px;
+}
+.logo{
+    color: #79a7fc;
+    font-size: 30px;
+    font-family: serif;
+    padding-left: 10px;
+    padding-top: 10px;
+    float: left;
+}
+.menu{
+    width: 400px;
+    float: left;
+    height: 80px;
+}
+ul{
+    padding-right: 40px;
+    float: right;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+ul li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 23px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #000000;
+    font-family: arial;
+    transition: 0.1s ease-in-out;
+    font-weight: bold;
+}
+ul li a:hover{
+    color: #79a7fc;
+}
+.about{
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.5)50%,rgba(255, 255, 255, 0.5)50%), url(2.jpg) center top no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: #ffffff;
+    padding-top: 40px;
+    border-bottom: 1px solid #000000;
+    border-top: 1px solid #000000;
+}
+.services{
+    width: 100%;
+    height: 500px;
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.5)50%,rgba(255, 255, 255, 0.5)50%), url(3.jpg) center top no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 20px;
+    font-size: 20px;
+    
+  
+    
+}
+.services {
+  padding: 40px 20px;
+}
+
+.services-header {
+  margin-bottom: 24px;
+  font-size: 24px;
+}
+
+services-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  align-items: stretch; 
+}
+
+.services-list .card {
+  flex: 1 1 0;      
+  width: 430px;     
+  height: 200px;
+  background: #ffffff;
+  border: 2px solid #000000;
+  border-radius: 12px;
+  padding: 20px;
+  box-sizing: border-box;
+
+}
+.contact{
+    padding-left: 20px;
+    font-size: 20px;
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.5)50%,rgba(255, 255, 255, 0.5)50%), url(4.jpg) center top no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 40px;
+    border-bottom: 1px solid #000000;
+    border-top: 1px solid #000000;
+}
+.logo {
+  margin: 0;
+  font-size: 30px;
+  font-family: serif;
+}
+
+.logo a {
+  color: #79a7fc;
+  text-decoration: none;
+  display: inline-block;
+  transition: opacity 0.15s ease-in-out;
+}
+
+.logo a:hover {
+  opacity: 0.8;
+}
+.stores{
+    width: 100%;
+    height: 70px;
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.5)50%,rgba(255, 255, 255, 0.5)50%), url(5.jpg) center top no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 20px;
+    font-size: 20px;
+    border-bottom: 2px solid #96b2b4;
+    border-top: 2px solid #96b2b4;
+}
+.animal-bite-center{
+    
+    width: 100%;
+    height: 320px;
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.5)50%,rgba(255, 255, 255, 0.5)50%), url(6.jpg) center top no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 20px;
+    font-size: 20px;
+    border-bottom: 4px solid #96b2b4;
+    border-top: 2px solid #96b2b4;
+}
+.animal-bite-center-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 20px;
+  list-style: none;
+  float: none;
+  padding: 0; 
+  margin: 0;
+}
+.animal-bite-center-list .card{
+  
+ flex: 0 1 430px;   
+  min-width: 260px;
+  min-height: 200px;
+  font-size: 20px;
+  background: #ffffff;
+  border: 2px solid #000000;
+  border-radius: 12px;
+  padding: 16px; 
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.animal-shelter{
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.5)50%,rgba(255, 255, 255, 0.5)50%), url(7.jpg) center top no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 40px;
+    font-size: 20px;
+    border-bottom: 2px solid #96b2b4;
+
+}
+.animal-shelter-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 20px;
+  list-style: none;
+  float: none;
+  padding: 0; 
+  margin: 0;
+}
+.animal-shelter-list .card{
+  
+ flex: 0 1 430px;   
+  min-width: 260px;
+  min-height: 200px;
+  font-size: 20px;
+  background: #ffffff;
+  border: 2px solid #000000;
+  border-radius: 12px;
+  padding: 16px; 
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.grooming{
+    width: 100%;
+    height: 440px;
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.5)50%,rgba(255, 255, 255, 0.5)50%), url(8.jpg) center top no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 40px;
+    font-size: 20px;
+    border-top: 2px solid #96b2b4;
+    border-bottom: 2px solid #96b2b4;
+}
+.grooming-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 20px;
+  list-style: none;
+  float: none;
+  padding: 0; 
+  margin: 0;
+}
+.grooming-list .card{
+  
+ flex: 0 1 430px;   
+  min-width: 260px;
+  min-height: 200px;
+  font-size: 20px;
+  background: #ffffff;
+  border: 2px solid #000000;
+  border-radius: 12px;
+  padding: 16px; 
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
